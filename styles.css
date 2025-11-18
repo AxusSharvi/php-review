@@ -1,0 +1,71 @@
+body {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+}
+
+button {
+    background-color: lightblue;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 4px;
+    color: black;
+}
+
+input {
+    margin: 5px;
+    padding: 10px;
+    border: 4px solid-black;
+
+}
+
+.selection {
+    margin: 5px;
+    padding: 20px;
+    border: 4px solid-black;
+
+}
+
+option {
+    margin: 5px;
+    padding: 10px;
+    border: 4px solid-black;
+
+}
+
+.success {
+    background-color: lightgreen;
+    width: 100vw;
+    padding: 20px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table,
+td,
+td {
+    border: 2px solid-black;
+
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+}
